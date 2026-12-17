@@ -1,3 +1,4 @@
+import {specialSprite} from './special-sprites.js';
 // Original rounded, layered 128px chibi assets, generated in Canvas. No external art.
 const cache=new Map();const outline='#241e2d';
 function round(c,x,y,w,h,r,fill,stroke=outline,l=4){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fill;c.fill();if(stroke){c.lineWidth=l;c.strokeStyle=stroke;c.stroke()}}
@@ -7,7 +8,7 @@ export const appearances={Sak:{skin:'#c98e66',hair:'#292532',cloth:'#353440',acc
 export const skins=['#edbb91','#cf966e','#b97849','#995b3c','#78462f','#593729'];
 export const hairColors=['#211e28','#382c35','#644332','#a46b42','#d2ac68','#d5c7c9','#8056b1'];
 export const clothes=['#353440','#754991','#587a79','#aa5354','#b89b64','#376b94','#e7dcd1'];
-export function character(a,dir=0,frame=0,kind='person'){let k=JSON.stringify([a,dir,frame,kind]);if(cache.has(k))return cache.get(k);if(cache.size>720)cache.clear();let cv=document.createElement('canvas');cv.width=cv.height=128;let c=cv.getContext('2d');let back=dir===4||dir===3||dir===5,left=dir>=5,side=dir===2||dir===6,diagonal=dir===1||dir===7||dir===3||dir===5;let shift=side?7:diagonal?4:0;if(left){c.translate(128,0);c.scale(-1,1)}let bob=frame%2?2:0,leg=frame===1?5:frame===3?-5:0;c.translate(0,bob);
+export function character(a,dir=0,frame=0,kind='person'){let special=specialSprite(a,dir,frame,kind,appearances);if(special)return special;let k=JSON.stringify([a,dir,frame,kind]);if(cache.has(k))return cache.get(k);if(cache.size>720)cache.clear();let cv=document.createElement('canvas');cv.width=cv.height=128;let c=cv.getContext('2d');let back=dir===4||dir===3||dir===5,left=dir>=5,side=dir===2||dir===6,diagonal=dir===1||dir===7||dir===3||dir===5;let shift=side?7:diagonal?4:0;if(left){c.translate(128,0);c.scale(-1,1)}let bob=frame%2?2:0,leg=frame===1?5:frame===3?-5:0;c.translate(0,bob);
 ellipse(c,64,112,34,7,'#1c182a45',null);round(c,40,90+leg,19,23,8,'#282736');round(c,69,90-leg,19,23,8,'#282736');round(c,36,106+leg,25,10,5,'#171923');round(c,67,106-leg,25,10,5,'#171923');
 if(a.style==='wavy'){for(let i=0;i<5;i++){ellipse(c,35+i*4,60+i*8,15,19,a.hair);ellipse(c,93-i*3,59+i*8,15,18,a.hair)}}
 round(c,41,68,46,36,13,a.cloth);round(c,43,88,42,8,4,'#353041',null);round(c,61,87,10,9,3,a.accent,null);round(c,31,68-leg*.4,18,27,8,a.cloth);round(c,80,68+leg*.4,18,27,8,a.cloth);ellipse(c,39,91-leg*.4,8,9,a.skin);ellipse(c,89,91+leg*.4,8,9,a.skin);
