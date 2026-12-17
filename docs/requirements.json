@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "requirements": [
+    {
+      "id": 1,
+      "title": "Instrucción principal",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 2,
+      "title": "Concepto",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 3,
+      "title": "Gráficos",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 4,
+      "title": "Animaciones",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 5,
+      "title": "Personajes",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 6,
+      "title": "Controles",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 7,
+      "title": "Interfaz",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 8,
+      "title": "Mundo abierto",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 9,
+      "title": "Establecimientos",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 10,
+      "title": "Vehículos",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 11,
+      "title": "Supervivencia",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 12,
+      "title": "Medicina",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 13,
+      "title": "Sustancias ficticias",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 14,
+      "title": "Arsenal",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 15,
+      "title": "Infectados",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 16,
+      "title": "NPC",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 17,
+      "title": "Fauna",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 18,
+      "title": "Progresión",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 19,
+      "title": "Construcción",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 20,
+      "title": "Crafting",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 21,
+      "title": "Inventario",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 22,
+      "title": "Economía",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 23,
+      "title": "Vida cotidiana",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 24,
+      "title": "Celular",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 25,
+      "title": "Audio",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 26,
+      "title": "Clima",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 27,
+      "title": "Eventos",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 28,
+      "title": "Campaña",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 29,
+      "title": "Multijugador",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 30,
+      "title": "Arquitectura",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 31,
+      "title": "Optimización",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 32,
+      "title": "Guardado",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 33,
+      "title": "Orden",
+      "status": "pendiente de aceptación"
+    },
+    {
+      "id": 34,
+      "title": "Aceptación",
+      "status": "pendiente de aceptación"
+    }
+  ],
+  "modules": [
+    {
+      "id": "RUTA PIXEL",
+      "scope": "Render, atlas, capas, animación",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA WORLD",
+      "scope": "16 regiones, chunks, rutas, coordenadas, interiores",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA LIFE",
+      "scope": "Hambre, sed, energía, fatiga, higiene, enfermedades",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA MEDICAL",
+      "scope": "11 zonas y tratamientos ficticios",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA DRIVE",
+      "scope": "Vehículos, pasajeros, maleteros, conducción",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA MECHANIC",
+      "scope": "Componentes, reparación, combustible",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA DIRECTOR",
+      "scope": "Calma, tensión, horda, recuperación",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA AI",
+      "scope": "NPC, rutinas, navegación, fauna",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA RPG",
+      "scope": "18 ramas de 10 rangos",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA HOME",
+      "scope": "Propiedades, muebles, construcción, energía y agua",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA ECONOMY",
+      "scope": "CLP, comercio, trabajos, banco, stock",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA SOCIAL",
+      "scope": "Relaciones, reputación, facciones, mascotas",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA MOBILE",
+      "scope": "Celular con aplicaciones funcionales",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA LIVE",
+      "scope": "Fuentes autorizadas, diferenciación real/simulado",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA AUDIO",
+      "scope": "Música original, radio, sonidos",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA ONLINE",
+      "scope": "Servidor autoritativo, salas, reconexión, nube",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA STUDIO",
+      "scope": "Editor por capas y Sak/Fer",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA OPTIMIZER",
+      "scope": "Chunks, caché LRU, culling, FPS",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA GUARDIAN",
+      "scope": "Autenticación, roles y validación",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA SAVE",
+      "scope": "Slots, autosave, migración, mundo persistente",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA INPUT",
+      "scope": "Joystick fijo/flotante/cruceta, teclado y mando",
+      "status": "parcial"
+    },
+    {
+      "id": "RUTA INVENTORY",
+      "scope": "Peso, stacks, durabilidad, contenedores",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA COMBAT",
+      "scope": "Arsenal, proyectiles, autoapuntado, daño",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA QUEST",
+      "scope": "Campaña de seis capítulos, misiones y eventos",
+      "status": "pendiente"
+    },
+    {
+      "id": "RUTA CLIMATE",
+      "scope": "Clima regional, estaciones, ciclo día/noche",
+      "status": "pendiente"
+    }
+  ],
+  "constraints": [
+    "2D exclusivamente, pixel art chibi cenital 3/4",
+    "No sprites provisionales como arte final",
+    "Sin publicidad, sin microtransacciones obligatorias",
+    "Sin copiar assets de juegos externos",
+    "Sak administrativo solo mediante autorización de servidor",
+    "No afirmar implementación sin pruebas reales",
+    "Prompt maestro de 34 puntos del propietario permanece vinculante"
+  ]
+}

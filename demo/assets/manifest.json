@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "cell": 128,
+  "directions": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "pivot": [
+    64,
+    112
+  ],
+  "characters": {
+    "Sak": null,
+    "Fer": null
+  },
+  "tiles": {},
+  "note": "No art supplied yet. Map colors are diagnostic; never substitute avatar shapes."
+}

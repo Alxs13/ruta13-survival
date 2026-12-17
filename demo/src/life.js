@@ -1,0 +1,2 @@
+export function newLife(){return{health:100,hunger:100,water:100,energy:100,exhausted:false}}
+export function tickLife(l,dt,sprint,mult=1){const clamp=v=>Math.max(0,Math.min(100,v));l.hunger=clamp(l.hunger-dt*100/7200*mult);l.water=clamp(l.water-dt*100/5400*mult);l.energy=clamp(l.energy+dt*(sprint?-100/60:100/15));if(l.energy<=0)l.exhausted=true;if(l.energy>=15)l.exhausted=false;if(!l.hunger||!l.water)l.health=clamp(l.health-dt*.25);return l}
